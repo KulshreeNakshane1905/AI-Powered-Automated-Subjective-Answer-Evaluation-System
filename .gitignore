@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databases & Flask Instance
+*.db
+*.sqlite
+*.sqlite3
+answer_evaluation_21_updated/answer_evaluation_2_updated/instance/
+
+# Application Uploads and Results
+answer_evaluation_21_updated/answer_evaluation_2_updated/uploads/*
+!answer_evaluation_21_updated/answer_evaluation_2_updated/uploads/.gitkeep
+answer_evaluation_21_updated/answer_evaluation_2_updated/results/*
+!answer_evaluation_21_updated/answer_evaluation_2_updated/results/.gitkeep
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Editor / System
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
